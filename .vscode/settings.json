@@ -1,0 +1,33 @@
+{
+    "files.associations": {
+        "__locale": "cpp",
+        "string": "cpp",
+        "string_view": "cpp",
+        "__hash_table": "cpp",
+        "system_error": "cpp",
+        "variant": "cpp",
+        "istream": "cpp",
+        "common.h": "c",
+        "statement_code.h": "c",
+        "__bit_reference": "cpp",
+        "bitset": "cpp",
+        "unordered_map": "cpp",
+        "__node_handle": "cpp",
+        "atomic": "cpp",
+        "__memory": "cpp",
+        "limits": "cpp",
+        "locale": "cpp",
+        "optional": "cpp",
+        "ratio": "cpp",
+        "tuple": "cpp",
+        "vector": "cpp",
+        "typeinfo": "cpp",
+        "stdint.h": "c",
+        "__split_buffer": "cpp",
+        "array": "cpp",
+        "initializer_list": "cpp",
+        "*.inc": "c",
+        "error_code.h": "c",
+        "stdlib.h": "c"
+    }
+}
